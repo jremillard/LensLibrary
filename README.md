@@ -1,0 +1,1 @@
+Images for the description of https://github.com/nzhagen/LensLibrary/pull/1. They are excerpts of the published US patents named in the file names, with the relevant values marked in yellow. Please keep this branch: the pull request's description shows these files.
